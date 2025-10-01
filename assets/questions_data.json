@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "question": "Which keyword is used to declare a variable that is assigned only once at runtime?",
+    "options": [
+      "const",
+      "var",
+      "final",
+      "static"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The 'final' keyword is used for variables whose values cannot be changed after they are initialized. They are assigned at runtime."
+  },
+  {
+    "id": 2,
+    "question": "What is the entry point function for a Dart application?",
+    "options": [
+      "start()",
+      "run()",
+      "main()",
+      "init()"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Like C++ or Java, the 'main()' function is the required, top-level function where app execution starts."
+  },
+  {
+    "id": 3,
+    "question": "What is the primary purpose of the 'build' method in a Flutter Widget?",
+    "options": [
+      "To initialize the Widget's state",
+      "To handle user input events",
+      "To describe the part of the UI represented by the widget",
+      "To dispose of resources when the widget is removed"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The 'build' method returns a widget tree that describes the user interface represented by the current widget."
+  },
+  {
+    "id": 4,
+    "question": "Which type of Widget is used for UI components that can change its state during the lifetime of the application?",
+    "options": [
+      "StatelessWidget",
+      "StatefulWidget",
+      "ContainerWidget",
+      "LayoutWidget"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "StatefulWidgets have mutable state and are used for dynamic UI elements."
+  },
+  {
+    "id": 5,
+    "question": "In Dart, how do you handle asynchronous operations and work with values that might be available in the future?",
+    "options": [
+      "Syncables",
+      "Promises",
+      "Futures",
+      "Tasks"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Dart uses the 'Future' class to represent a value or error that will be available at some time in the future."
+  },
+  {
+    "id": 6,
+    "question": "What does 'Hot Reload' do in Flutter development?",
+    "options": [
+      "Compiles the entire application code and restarts the app",
+      "Injects updated source code files into the running Dart Virtual Machine",
+      "Re-downloads all dependencies from pub.dev",
+      "Only updates the application's assets (images, fonts)"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Hot Reload injects code changes into the running Dart VM, allowing the app state to be preserved while the UI is rebuilt quickly."
+  },
+  {
+    "id": 7,
+    "question": "Which data type in Dart is used to define a collection of unique items?",
+    "options": [
+      "List",
+      "Map",
+      "Set",
+      "Array"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "A Set is an unordered collection of unique items. It does not allow duplicate elements."
+  },
+  {
+    "id": 8,
+    "question": "Which widget is responsible for providing the application-level theme, navigation, and other fundamental setup?",
+    "options": [
+      "Container",
+      "Scaffold",
+      "MaterialApp",
+      "SafeArea"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "MaterialApp wraps the entire application and provides the structure for material design, routing, and theming."
+  },
+  {
+    "id": 9,
+    "question": "What is the name of Dart's mechanism for achieving concurrency and running code in parallel?",
+    "options": [
+      "Workers",
+      "Threads",
+      "Isolates",
+      "Processes"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Isolates are separate units of execution that communicate by sending messages, preventing shared mutable state."
+  },
+  {
+    "id": 10,
+    "question": "In Flutter, what is the term for the process of using the parent's layout constraints to determine the child's size and position?",
+    "options": [
+      "Constraint Propagation",
+      "Layout Pass",
+      "Boxing Model",
+      "Render Tree"
+    ],
+    "correctAnswerIndex": 0,
+    "explanation": "Flutter's layout system follows the principle of 'Constraints flow down. Sizes flow up. Parent sets position.' (Constraint Propagation)."
+  },
+  {
+    "id": 11,
+    "question": "How do you define a constant value that is known at compile-time in Dart?",
+    "options": [
+      "static",
+      "late",
+      "const",
+      "final"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "'const' is used for compile-time constants. 'final' is for single-assignment variables set at runtime or compile-time."
+  },
+  {
+    "id": 12,
+    "question": "Which type of widget is typically the root of a visual structure and provides properties like an AppBar, Drawer, and body?",
+    "options": [
+      "Container",
+      "Scaffold",
+      "Row",
+      "Column"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "Scaffold implements the basic material design visual layout structure."
+  },
+  {
+    "id": 13,
+    "question": "What is Null Safety primarily intended to eliminate in Dart?",
+    "options": [
+      "Type errors",
+      "Unused code",
+      "Runtime null-dereference errors (NullPointerException)",
+      "Infinite loops"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Dart's sound Null Safety ensures that variables cannot be null unless you explicitly say they can be, eliminating NullPointerExceptions."
+  },
+  {
+    "id": 14,
+    "question": "In a StatefulWidget, where should network requests or database subscriptions typically be initialized?",
+    "options": [
+      "The 'build' method",
+      "The 'initState' method",
+      "The 'dispose' method",
+      "The constructor"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "initState() is called once when the object is inserted into the tree and is the ideal place for one-time setup, like data fetching."
+  },
+  {
+    "id": 15,
+    "question": "The '??' operator in Dart is known as the:",
+    "options": [
+      "Conditional operator",
+      "Ternary operator",
+      "Null-aware assignment operator",
+      "Null check operator"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "The '??' operator (if null operator) returns the expression on the left unless it's null, in which case it returns the expression on the right."
+  },
+  {
+    "id": 16,
+    "question": "Which of the following is NOT a fundamental type of key in Flutter?",
+    "options": [
+      "ValueKey",
+      "GlobalKey",
+      "ObjectKey",
+      "LayoutKey"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "ValueKey, GlobalKey, and ObjectKey are used to uniquely identify widgets/elements across widget rebuilds."
+  },
+  {
+    "id": 17,
+    "question": "What is the primary way to define a typed function that will emit a sequence of values over time?",
+    "options": [
+      "Future",
+      "Stream",
+      "Iterable",
+      "Generator"
+    ],
+    "correctAnswerIndex": 1,
+    "explanation": "A Stream is a sequence of asynchronous data events, used for things like user input events or server data."
+  },
+  {
+    "id": 18,
+    "question": "Which Flutter widget is used to arrange other widgets horizontally?",
+    "options": [
+      "Stack",
+      "Column",
+      "Grid",
+      "Row"
+    ],
+    "correctAnswerIndex": 3,
+    "explanation": "The Row widget arranges its children in a horizontal array."
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is an example of a Dart factory constructor?",
+    "options": [
+      "A constructor that uses the 'new' keyword to create an object.",
+      "A constructor that cannot be called externally.",
+      "A constructor that can return an existing instance of the class or a subclass.",
+      "A constructor that only takes named parameters."
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Factory constructors can return an instance of the class or a subclass, and they do not necessarily create a new instance every time."
+  },
+  {
+    "id": 20,
+    "question": "In Flutter, what is the purpose of the 'setState()' method?",
+    "options": [
+      "To immediately run a background task",
+      "To rebuild the entire application's UI",
+      "To notify the framework that the internal state of a StatefulWidget has changed",
+      "To navigate to a new screen"
+    ],
+    "correctAnswerIndex": 2,
+    "explanation": "Calling setState() notifies the framework that the widget's internal state has changed, causing the framework to schedule a 'build' for the State object."
+  }
+]
